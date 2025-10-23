@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>JYB Netlearn</title>
+    <link rel="stylesheet" href="static/styles.css">
+</head>
+<body>
+
+    <!-- Barra de navegación -->
+    <header>
+        <div class="container">
+            <div class="logo">JYB Netlearn</div>
+            <nav>
+                <ul id="nav-no-auth">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="cursos.html">Cursos</a></li>
+                    <li><a href="acerca-de-nosotros.html">Acerca de Nosotros</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                    <li><a href="#" onclick="mostrarModal('loginModal')">Iniciar Sesión</a></li>
+                    <li><a href="#" onclick="mostrarModal('registroModal')">Registrarse</a></li>
+                    <li><a href="#" onclick="mostrarModal('perfilModal')">Perfil</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Saludo usuario -->
+    <div id="saludo-usuario"></div>
+
+    <main>
+        <!-- Sección bienvenida -->
+        <section class="columna derecha">
+            <div class="texto">
+                <h1>Bienvenido a JYB Netlearn</h1>
+                <p>🛸 JYB Netlearn es una plataforma educativa diseñada para enseñar redes de computadores de manera práctica e interactiva. A través de cursos con contenido audiovisual, actividades y simulaciones, los usuarios pueden aprender a su ritmo y desde cualquier lugar.</p>
+                <a href="cursos.html" class="btn">Ver cursos</a>
+            </div>
+            <div class="imagen">
+                <img src="logo.jpg" alt="Logo JYB">
+            </div>
+        </section>
+
+        <!-- Beneficios -->
+        <section class="beneficios">
+            <div class="card">
+                <div>📺</div>
+                <h3>Modalidad 100% virtual</h3>
+                <p>El contenido está disponible las 24 horas del día para que puedas estudiar en tu propio horario.</p>
+            </div>
+            <div class="card">
+                <div>🎓</div>
+                <h3>Certificación con Emblemas</h3>
+                <p>Al finalizar el curso puedes obtener un certificado con validez internacional. <a href="cursos.html">Ver más</a></p>
+            </div>
+            <div class="card">
+                <div>🔑</div>
+                <h3>Acceso ilimitado</h3>
+                <p>Tendrás acceso de por vida a los cursos, materiales y actualizaciones sin costo adicional.</p>
+            </div>
+            <div class="card">
+                <div>🤝</div>
+                <h3>Soporte y acompañamiento</h3>
+                <p>Contarás con un equipo de apoyo que te guiará en el proceso de aprendizaje y resolverá tus dudas.</p>
+            </div>
+        </section>
+
+        <!-- Sección destacada -->
+        <section class="columna izquierda">
+            <div class="texto">
+                <h2>Aprende Redes Paso a Paso</h2>
+                <p>🎯 ¡Empieza hoy a construir tu futuro! En JYB Netlearn, aprender redes es fácil, práctico y está al alcance de todos. No necesitas experiencia, solo ganas de aprender. ¡Conéctate al conocimiento y transforma tu camino!</p>
+                <a href="cursos.html" class="btn">Explorar ahora</a>
+            </div>
+            <div class="imagen">
+                <img src="imagen3.jpg" alt="Curso de redes" />
+            </div>
+        </section>
+
+        <!-- Sección oportunidades -->
+        <section class="columna derecha">
+            <div class="imagen">
+                <img src="popocho.png" alt="Niños aprendiendo">
+            </div>
+            <div class="texto">
+                <h1>Un Futuro con Oportunidades</h1>
+                <p>🚀 Todos los niños y niñas merecen la oportunidad de aprender. Con tu apoyo, podemos derribar las barreras educativas y abrirles un futuro lleno de posibilidades. Únete a esta misión y sé parte del cambio.</p>
+                <a href="acerca-de-nosotros.html" class="btn">Ver cursos</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2025 JYB Netlearn - Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Modal de Login -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="cerrarModal('loginModal')">&times;</span>
+            <h2>Iniciar Sesión</h2>
+            <div class="error-message" id="loginError"></div>
+            <div class="success-message" id="loginSuccess"></div>
+            <form id="loginForm">
+                <input type="email" id="loginEmail" placeholder="Correo electrónico" required>
+                <input type="password" id="loginPassword" placeholder="Contraseña" required>
+                <button type="submit">Iniciar Sesión</button>
+            </form>
+            <a href="#" onclick="cambiarModal('loginModal', 'registroModal')">¿No tienes cuenta? Regístrate aquí</a>
+            <a href="#" onclick="recuperarPassword()">¿Olvidaste tu contraseña?</a>
+        </div>
+    </div>
+
+    <!-- Modal de Registro -->
+    <div id="registroModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="cerrarModal('registroModal')">&times;</span>
+            <h2>Crear Cuenta</h2>
+            <div class="error-message" id="registroError"></div>
+            <div class="success-message" id="registroSuccess"></div>
+            <form id="registroForm">
+                <input type="text" id="registroNombre" placeholder="Nombre completo" required>
+                <input type="email" id="registroEmail" placeholder="Correo electrónico" required>
+                <input type="password" id="registroPassword" placeholder="Contraseña" required>
+                <input type="password" id="confirmarPassword" placeholder="Confirmar contraseña" required>
+                <button type="submit">Crear Cuenta</button>
+            </form>
+            <a href="#" onclick="cambiarModal('registroModal', 'loginModal')">¿Ya tienes cuenta? Inicia sesión aquí</a>
+        </div>
+    </div>
+
+    <!-- Modal de Perfil -->
+    <div id="perfilModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="cerrarModal('perfilModal')">&times;</span>
+            <h2>Mi Perfil</h2>
+            <div id="perfilInfo">
+                <div style="text-align: center; margin-bottom: 20px;">
+                    <div style="width: 80px; height: 80px; background-color: #4CAF50; border-radius: 50%; margin: 0 auto 15px; display: flex; align-items: center; justify-content: center; font-size: 32px; color: white;">
+                        👤
+                    </div>
+                    <h3 id="perfilNombre">Usuario</h3>
+                    <p id="perfilEmail" style="color: #aaa;">No logueado</p>
+                </div>
+                <button onclick="cerrarSesion()" style="width: 100%; background-color: #ff6b6b; padding: 15px; border: none; border-radius: 10px; color: white; font-weight: bold; cursor: pointer; transition: all 0.3s ease;">Cerrar Sesión</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Firebase SDK v8 -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+
+    <script>
+        // Configuración Firebase
+        const firebaseConfig = {
+          apiKey: "AIzaSyB0YnEVKCfwL_01rIg77Z-VscbJ2pGkVVY",
+          authDomain: "jyb-netlearn-4915c.firebaseapp.com",
+          projectId: "jyb-netlearn-4915c",
+          storageBucket: "jyb-netlearn-4915c.appspot.com",
+          messagingSenderId: "178015000219",
+          appId: "1:178015000219:web:854cfcee1ea5fe2466983e"
+        };
+        firebase.initializeApp(firebaseConfig);
+        const auth = firebase.auth();
+
+        let usuarioActual = null;
+
+        // 🔄 Mantener sesión activa si el usuario ya estaba logueado
+        auth.onAuthStateChanged(function(user) {
+            if (user) {
+                usuarioActual = { uid: user.uid, email: user.email, nombre: user.displayName || "Usuario" };
+                actualizarUIUsuarioLogueado();
+            } else {
+                usuarioActual = null;
+            }
+        });
+
+        // Modales
+        function mostrarModal(id){
+            if(id === 'perfilModal' && !usuarioActual) {
+                alert('Debes iniciar sesión para ver tu perfil');
+                return;
+            }
+            document.getElementById(id).classList.add('show');
+        }
+        function cerrarModal(id){document.getElementById(id).classList.remove('show');}
+        function cambiarModal(actual,nuevo){cerrarModal(actual);setTimeout(()=>{mostrarModal(nuevo)},300);}
+
+        // Registro
+        document.getElementById('registroForm').addEventListener('submit',(e)=>{
+            e.preventDefault();
+            const nombre=document.getElementById('registroNombre').value;
+            const email=document.getElementById('registroEmail').value;
+            const password=document.getElementById('registroPassword').value;
+            const confirmar=document.getElementById('confirmarPassword').value;
+            if(password!==confirmar){alert("Las contraseñas no coinciden");return;}
+            auth.createUserWithEmailAndPassword(email,password)
+                .then(cred=>{
+                    usuarioActual = { uid: cred.user.uid, email: cred.user.email, nombre: nombre };
+                    alert("¡Cuenta creada exitosamente!");
+                    cerrarModal('registroModal');
+                    mostrarModal('loginModal');
+                })
+                .catch(err=>alert(err.message));
+        });
+
+        // Login
+        document.getElementById('loginForm').addEventListener('submit',(e)=>{
+            e.preventDefault();
+            const email=document.getElementById('loginEmail').value;
+            const password=document.getElementById('loginPassword').value;
+
+            // 🔑 Mantener sesión aunque se cierre el navegador
+            auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL)
+                .then(()=>{
+                    return auth.signInWithEmailAndPassword(email,password);
+                })
+                .then(cred=>{
+                    usuarioActual = { uid: cred.user.uid, email: cred.user.email, nombre: cred.user.displayName || "Usuario" };
+                    alert("¡Inicio de sesión exitoso!");
+                    cerrarModal('loginModal');
+                    actualizarUIUsuarioLogueado();
+                })
+                .catch(err=>alert(err.message));
+        });
+
+        // Actualizar UI
+        function actualizarUIUsuarioLogueado(){
+            const saludoElement = document.getElementById('saludo-usuario');
+            if(saludoElement) {
+                saludoElement.innerHTML=`¡Hola, ${usuarioActual.email}!`;
+                saludoElement.style.display='block';
+            }
+            document.getElementById('perfilNombre').textContent = usuarioActual.nombre;
+            document.getElementById('perfilEmail').textContent = usuarioActual.email;
+        }
+
+        // Cerrar sesión
+        function cerrarSesion(){
+            auth.signOut().then(()=>{
+                usuarioActual=null;
+                location.reload();
+            });
+        }
+
+        // Recuperar contraseña
+        function recuperarPassword(){
+            const email=prompt('Ingresa tu email:');
+            if(email){auth.sendPasswordResetEmail(email).then(()=>alert('Correo enviado')).catch(err=>alert(err.message));}
+        }
+    </script>
+
+</body>
+</html>

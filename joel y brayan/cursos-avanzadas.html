@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Curso 3 - Redes Avanzadas y Seguridad | JYB Netlearn</title>
+  <link rel="stylesheet" href="static/styles.css">
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <nav>
+    <ul class="navbar">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="cursos.html">Cursos</a></li>
+      <li><a href="acerca-de-nosotros.html">Acerca de Nosotros</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Encabezado del curso -->
+  <header>
+    <h1>🛡️ Curso 3: Redes Avanzadas y Seguridad</h1>
+    <h2>Plataforma Educativa JYB Netlearn</h2>
+  </header>
+
+  <!-- Bienvenida -->
+  <section>
+    <h2>Bienvenida</h2>
+    <p>
+      ¡Bienvenido al tercer curso! Aquí explorarás el funcionamiento interno de redes más complejas, y aprenderás técnicas de protección de datos y dispositivos frente a amenazas cibernéticas. Este curso es esencial para quien aspira a ser administrador de redes o especialista en ciberseguridad. Vamos a profundizar en conceptos clave para fortalecer redes modernas, eficientes y seguras.
+    </p>
+  </section>
+
+  <!-- Video principal -->
+  <div class="contenido-video">
+    <video controls>
+      <source src="Redes.mp4.mp4" type="video/mp4">
+      Tu navegador no soporta la reproducción de video.
+    </video>
+  </div>
+
+  <!-- Contenido del curso -->
+  <section>
+    <h2>Módulo 1: Topologías de red avanzadas</h2>
+    <p><strong>Pregunta:</strong> ¿Cuáles son las topologías de red avanzadas y cómo funcionan?</p>
+    <p><strong>Respuesta:</strong> Las topologías avanzadas combinan estructuras simples para mejorar la escalabilidad, rendimiento y tolerancia a fallos. Entre las más comunes están:</p>
+    <ul>
+      <li><strong>Topología en malla:</strong> Cada nodo se conecta con varios otros. Esto mejora la redundancia y reduce los puntos únicos de fallo.</li>
+      <li><strong>Topología híbrida:</strong> Combinación de varias topologías (estrella, bus, anillo). Común en redes empresariales grandes.</li>
+      <li><strong>Topología en árbol:</strong> Conecta varios nodos jerárquicamente. Se usa en redes organizadas por departamentos.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Módulo 2: VLANs y segmentación</h2>
+    <p><strong>Pregunta:</strong> ¿Qué es una VLAN y para qué sirve?</p>
+    <p><strong>Respuesta:</strong> Una VLAN (Virtual LAN) permite segmentar una red física en subredes lógicas independientes, incluso si los dispositivos están conectados al mismo switch. Aumenta la seguridad, mejora el rendimiento y facilita la organización de la red.</p>
+  </section>
+
+  <section>
+    <h2>Módulo 3: Enrutamiento dinámico</h2>
+    <p><strong>Pregunta:</strong> ¿Qué es el enrutamiento dinámico?</p>
+    <p><strong>Respuesta:</strong> El enrutamiento dinámico permite que los routers aprendan automáticamente las rutas óptimas, adaptándose a los cambios en la red. Protocolos comunes: RIP, OSPF y EIGRP.</p>
+  </section>
+
+  <section>
+    <h2>Módulo 4: Firewalls y control de acceso</h2>
+    <p><strong>Pregunta:</strong> ¿Qué función cumple un firewall?</p>
+    <p><strong>Respuesta:</strong> Actúa como una barrera que filtra el tráfico según reglas de seguridad, protegiendo la red frente a accesos no autorizados o ataques externos.</p>
+  </section>
+
+  <section>
+    <h2>Módulo 5: Amenazas y buenas prácticas</h2>
+    <p><strong>Pregunta:</strong> ¿Qué amenazas afectan a las redes y cómo prevenirlas?</p>
+    <p><strong>Respuesta:</strong> Amenazas comunes: malware, phishing, DDoS e interceptación de datos. Se previenen mediante antivirus, contraseñas seguras, autenticación 2FA y capacitación del personal.</p>
+  </section>
+
+  <section>
+    <h2>Módulo 6: VPN y conexiones seguras</h2>
+    <p><strong>Pregunta:</strong> ¿Qué es una VPN?</p>
+    <p><strong>Respuesta:</strong> Una VPN crea un túnel cifrado entre el usuario y la red destino, asegurando privacidad, cifrado y acceso remoto seguro.</p>
+  </section>
+
+  <section>
+    <h2>Extras del Curso</h2>
+    <ul>
+      <li>Laboratorios virtuales de VLAN y firewall</li>
+      <li>Simulaciones de ataques y defensa</li>
+      <li>Material complementario y certificado</li>
+    </ul>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- WIDGET DE CHAT FLOTANTE -->
+  <!-- ============================================ -->
+  <div id="chat-bubble">
+    <svg viewBox="0 0 24 24">
+      <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/>
+    </svg>
+    <div id="notification-badge">0</div>
+  </div>
+
+  <div id="chat-container">
+    <div id="chat-header">
+      <div>
+        <h3>Chat del Curso</h3>
+        <p id="online-count">Conectando...</p>
+      </div>
+      <button id="close-chat">×</button>
+    </div>
+
+    <div id="login-screen">
+      <h4>⚠️ Acceso Requerido</h4>
+      <p>Debes iniciar sesión en la plataforma para usar el chat</p>
+      <button id="redirect-login" onclick="window.location.href='index.html'">Ir a Iniciar Sesión</button>
+    </div>
+
+    <div id="messages-area"></div>
+    <div id="typing-indicator"></div>
+
+    <div id="message-input-area">
+      <input type="text" id="message-input" placeholder="Escribe un mensaje...">
+      <button id="send-btn">
+        <svg viewBox="0 0 24 24">
+          <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Firebase SDK v8 (MISMA VERSIÓN PARA TODO) -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+
+  <script>
+    console.log('🚀 Iniciando script del chat...');
+
+    // ============================================
+    // CONFIGURACIÓN DE FIREBASE AUTH
+    // ============================================
+    const authConfig = {
+      apiKey: "AIzaSyB0YnEVKCfwL_01rIg77Z-VscbJ2pGkVVY",
+      authDomain: "jyb-netlearn-4915c.firebaseapp.com",
+      projectId: "jyb-netlearn-4915c",
+      storageBucket: "jyb-netlearn-4915c.appspot.com",
+      messagingSenderId: "178015000219",
+      appId: "1:178015000219:web:854cfcee1ea5fe2466983e"
+    };
+
+    // Inicializar Firebase Auth
+    firebase.initializeApp(authConfig);
+    const auth = firebase.auth();
+    console.log('✅ Firebase Auth inicializado');
+
+    // ============================================
+    // CONFIGURACIÓN DE FIREBASE DATABASE (CHAT)
+    // ============================================
+    const chatConfig = {
+      apiKey: "AIzaSyAiVBSQzWPUB4MU6__zHNwgc1Xn3laiR0w",
+      authDomain: "chat-e7a0d.firebaseapp.com",
+      databaseURL: "https://chat-e7a0d-default-rtdb.firebaseio.com",
+      projectId: "chat-e7a0d",
+      storageBucket: "chat-e7a0d.firebasestorage.app",
+      messagingSenderId: "355057750955",
+      appId: "1:355057750955:web:994cf6f512f35a4021b8ee"
+    };
+
+    // Inicializar segunda instancia para Database
+    const chatApp = firebase.initializeApp(chatConfig, "chatApp");
+    const database = chatApp.database();
+    console.log('✅ Firebase Database inicializado');
+
+    // CONFIGURACIÓN DEL CHAT
+    const ROOM_ID = 'curso-2';
+
+    // Estado del chat
+    let username = '';
+    let isLoggedIn = false;
+    let lastMessageCount = 0;
+    let isTyping = false;
+    let typingTimeout;
+
+    // Elementos del DOM
+    const chatBubble = document.getElementById('chat-bubble');
+    const chatContainer = document.getElementById('chat-container');
+    const closeChat = document.getElementById('close-chat');
+    const loginScreen = document.getElementById('login-screen');
+    const messagesArea = document.getElementById('messages-area');
+    const messageInputArea = document.getElementById('message-input-area');
+    const messageInput = document.getElementById('message-input');
+    const sendBtn = document.getElementById('send-btn');
+    const onlineCount = document.getElementById('online-count');
+    const notificationBadge = document.getElementById('notification-badge');
+    const typingIndicator = document.getElementById('typing-indicator');
+
+    // Referencias de Firebase Database
+    const messagesRef = database.ref(`chats/${ROOM_ID}/messages`);
+    const usersRef = database.ref(`chats/${ROOM_ID}/users`);
+    const typingRef = database.ref(`chats/${ROOM_ID}/typing`);
+
+    // ============================================
+    // DETECTAR USUARIO AUTENTICADO
+    // ============================================
+    console.log('🔍 Verificando autenticación...');
+    
+    auth.onAuthStateChanged(function(user) {
+        console.log('👤 Usuario:', user);
+        
+        if (user) {
+            // ✅ Usuario autenticado - usar su nombre
+            username = user.displayName || user.email.split('@')[0];
+            console.log('✅ Nombre del usuario:', username);
+            autoLogin();
+        } else {
+            // ❌ No autenticado
+            console.log('❌ Usuario NO autenticado');
+            isLoggedIn = false;
+            loginScreen.style.display = 'flex';
+            messagesArea.classList.remove('show');
+            messageInputArea.classList.remove('show');
+        }
+    });
+
+    // Login automático
+    function autoLogin() {
+        console.log('🚀 Auto-login para:', username);
+        isLoggedIn = true;
+
+        // Agregar usuario online
+        const userRef = usersRef.child(username);
+        userRef.set({
+            name: username,
+            joinedAt: firebase.database.ServerValue.TIMESTAMP
+        }).then(() => {
+            console.log('✅ Usuario agregado a lista online');
+        }).catch(err => {
+            console.error('❌ Error al agregar usuario:', err);
+        });
+
+        // Eliminar al desconectar
+        userRef.onDisconnect().remove();
+
+        // Mostrar chat
+        loginScreen.style.display = 'none';
+        messagesArea.classList.add('show');
+        messageInputArea.classList.add('show');
+
+        // Mensaje del sistema
+        messagesRef.push({
+            type: 'system',
+            text: `${username} se ha unido al chat`,
+            timestamp: firebase.database.ServerValue.TIMESTAMP
+        });
+
+        console.log('✅ Chat iniciado');
+
+        // Cargar funcionalidades
+        loadMessages();
+        listenToUsers();
+        listenToTyping();
+    }
+
+    // Toggle chat
+    chatBubble.addEventListener('click', () => {
+        console.log('💬 Abriendo/cerrando chat');
+        chatContainer.classList.toggle('open');
+        if (chatContainer.classList.contains('open')) {
+            notificationBadge.classList.remove('show');
+            notificationBadge.textContent = '0';
+            lastMessageCount = 0;
+        }
+    });
+
+    closeChat.addEventListener('click', () => {
+        chatContainer.classList.remove('open');
+    });
+
+    // Cargar mensajes
+    function loadMessages() {
+        console.log('📩 Cargando mensajes...');
+        messagesRef.orderByChild('timestamp').limitToLast(50).on('child_added', (snapshot) => {
+            const msg = snapshot.val();
+            addMessageToDOM(msg);
+            
+            // Notificación
+            if (!chatContainer.classList.contains('open') && msg.username !== username && msg.type !== 'system') {
+                lastMessageCount++;
+                notificationBadge.textContent = lastMessageCount;
+                notificationBadge.classList.add('show');
+            }
+        });
+    }
+
+    // Escuchar usuarios online
+    function listenToUsers() {
+        usersRef.on('value', (snapshot) => {
+            const users = snapshot.val();
+            const count = users ? Object.keys(users).length : 0;
+            onlineCount.textContent = `${count} en línea`;
+        });
+    }
+
+    // Escuchar indicador de escritura
+    function listenToTyping() {
+        typingRef.on('value', (snapshot) => {
+            const typing = snapshot.val();
+            if (typing) {
+                const typingUsers = Object.entries(typing)
+                    .filter(([user, isTyping]) => user !== username && isTyping)
+                    .map(([user]) => user);
+                
+                if (typingUsers.length > 0) {
+                    typingIndicator.textContent = `${typingUsers[0]} está escribiendo...`;
+                    typingIndicator.style.display = 'block';
+                } else {
+                    typingIndicator.style.display = 'none';
+                }
+            }
+        });
+    }
+
+    // Enviar mensaje
+    sendBtn.addEventListener('click', sendMessage);
+    messageInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') sendMessage();
+    });
+
+    // Indicador de escritura
+    messageInput.addEventListener('input', () => {
+        if (!isTyping && isLoggedIn) {
+            isTyping = true;
+            typingRef.child(username).set(true);
+        }
+
+        clearTimeout(typingTimeout);
+        typingTimeout = setTimeout(() => {
+            isTyping = false;
+            if (isLoggedIn) {
+                typingRef.child(username).set(false);
+            }
+        }, 1000);
+    });
+
+    function sendMessage() {
+        const text = messageInput.value.trim();
+        if (text && isLoggedIn) {
+            messagesRef.push({
+                type: 'user',
+                username: username,
+                text: text,
+                timestamp: firebase.database.ServerValue.TIMESTAMP
+            });
+            messageInput.value = '';
+            
+            // Limpiar indicador
+            isTyping = false;
+            typingRef.child(username).set(false);
+        }
+    }
+
+    // Agregar mensaje al DOM
+    function addMessageToDOM(msg) {
+        const messageDiv = document.createElement('div');
+        messageDiv.className = 'message';
+
+        if (msg.type === 'system') {
+            messageDiv.classList.add('system');
+            messageDiv.innerHTML = `<span>${msg.text}</span>`;
+        } else {
+            messageDiv.classList.add('user');
+            if (msg.username === username) {
+                messageDiv.classList.add('own');
+            }
+
+            const time = msg.timestamp ? formatTime(new Date(msg.timestamp)) : 'Ahora';
+            messageDiv.innerHTML = `
+                ${msg.username !== username ? `<div class="message-username">${msg.username}</div>` : ''}
+                <div class="message-bubble">
+                    <div>${msg.text}</div>
+                    <div class="message-time">${time}</div>
+                </div>
+            `;
+        }
+
+        messagesArea.appendChild(messageDiv);
+        messagesArea.scrollTop = messagesArea.scrollHeight;
+    }
+
+    function formatTime(date) {
+        return date.toLocaleTimeString('es-ES', { 
+            hour: '2-digit', 
+            minute: '2-digit' 
+        });
+    }
+
+    // Limpiar al cerrar
+    window.addEventListener('beforeunload', () => {
+        if (isLoggedIn) {
+            usersRef.child(username).remove();
+            typingRef.child(username).remove();
+        }
+    });
+
+    console.log('✅ Script del chat completado');
+  </script>
+
+</body>
+</html>

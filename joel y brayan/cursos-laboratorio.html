@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Curso - Laboratorio y Simulación | JYB Netlearn</title>
+  <link rel="stylesheet" href="static/styles.css">
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <nav>
+    <ul class="navbar">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="cursos.html">Cursos</a></li>
+      <li><a href="acerca-de-nosotros.html">Acerca de Nosotros</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Encabezado -->
+  <header>
+    <h1>🧪 Curso 4: Laboratorio y Simulación</h1>
+    <h2>Plataforma Educativa JYB Netlearn</h2>
+  </header>
+
+  <!-- Bienvenida -->
+  <section>
+    <h2>Bienvenida</h2>
+    <p>
+      El curso de <strong>Laboratorio y Simulación</strong> está diseñado para consolidar todos los conocimientos adquiridos en los cursos anteriores, llevándolos a la práctica a través de escenarios controlados con el uso de software especializado como <strong>Cisco Packet Tracer</strong>, <strong>GNS3</strong> y <strong>EVE-NG</strong>. Aquí no solo configurarás dispositivos, sino que también aprenderás a diseñar, probar, diagnosticar y documentar redes reales en entornos simulados. 
+    </p>
+    <p>
+      El objetivo principal es que adquieras la capacidad de <strong>resolver problemas técnicos complejos</strong> en situaciones simuladas, replicando casos de estudio del mundo laboral, como caídas de servicios, conflictos de enrutamiento, fallos de conectividad, problemas de seguridad y despliegue de nuevos servicios de red. 
+    </p>
+  </section>
+
+  <!-- Video -->
+  <div class="contenido-video">
+    <video controls>
+      <source src="Laboratorio.mp4.mp4" type="video/mp4">
+      Tu navegador no soporta la reproducción de video.
+    </video>
+  </div>
+
+  <!-- Módulo 1 -->
+  <section class="columna-curso izquierda">
+    <div class="imagen">
+      <img src="laboratorio 1.png" alt="entornos de simulacion">
+    </div>
+    <div class="texto">
+    <h2>Módulo 1: Introducción a los entornos de simulación</h2>
+    <p>
+     En este módulo conocerás las principales herramientas de simulación y emulación de redes utilizadas por profesionales e instituciones educativas. Aprenderás a instalar y configurar <strong>Cisco Packet Tracer</strong> para prácticas básicas y <strong>GNS3</strong> o <strong>EVE-NG</strong> para simulaciones avanzadas que requieren imágenes reales de sistemas operativos de red. Además, se explorará la diferencia entre simuladores y emuladores, sus ventajas, limitaciones y escenarios de uso.
+
+Un simulador como Cisco Packet Tracer permite crear entornos virtuales donde se pueden diseñar y probar topologías de red sin necesidad de contar con equipos físicos. Es una herramienta muy utilizada en la formación académica porque ofrece una interfaz sencilla y accesible, lo que facilita que los estudiantes adquieran habilidades prácticas en configuración de dispositivos y resolución de problemas. Sin embargo, al ser un entorno de simulación, algunas funciones de los equipos reales no están implementadas y existen limitaciones en comparación con un dispositivo físico.
+    </p>
+    <p>
+     Por otro lado, los emuladores como GNS3 y EVE-NG permiten trabajar con imágenes reales de routers, switches y firewalls, ofreciendo un comportamiento casi idéntico al de los equipos que se encuentran en un entorno de producción. Esto convierte a estas plataformas en herramientas imprescindibles para profesionales y estudiantes avanzados que buscan experimentar con configuraciones complejas, implementar protocolos de seguridad o realizar pruebas de interoperabilidad entre distintas marcas de dispositivos. A diferencia de los simuladores, los emuladores requieren mayores recursos de hardware y, en ocasiones, licencias oficiales para las imágenes de los sistemas operativos que se utilizan, lo que implica un nivel adicional de preparación.
+
+A lo largo del módulo se analizarán los escenarios en los que es más conveniente usar un simulador en lugar de un emulador, teniendo en cuenta aspectos como el objetivo de la práctica, los recursos disponibles y el nivel de realismo necesario. También se destacará la importancia de estas herramientas como complemento de la práctica con equipos físicos, ya que permiten reducir costos, ampliar las posibilidades de experimentación y mejorar la curva de aprendizaje en el campo de las redes.</p>
+  </section>
+
+  <!-- Módulo 2 -->
+  <section>
+    <h2>Módulo 2: Escenarios básicos de conectividad</h2>
+    <p>Aquí comenzarás a crear redes pequeñas, con un enfoque en la conectividad básica. Se trabajará con topologías simples de dos o más dispositivos, configurando direccionamiento estático, pruebas de conectividad mediante <em>ping</em> y el uso de comandos básicos de diagnóstico como <strong>show ip interface brief</strong>. Estas primeras configuraciones representan el punto de partida en el aprendizaje de redes, ya que permiten comprender cómo se establecen las relaciones entre equipos y cómo se valida la comunicación entre ellos de forma clara y estructurada.
+
+El objetivo es que comprendas cómo fluye la información en la red y cómo detectar errores comunes en la configuración inicial, tales como direcciones IP mal asignadas, problemas de cableado lógico, ausencia de gateways o errores en la máscara de subred. Durante este proceso aprenderás a analizar paso a paso la causa de los problemas de conectividad y a solucionarlos utilizando comandos que ofrecen visibilidad sobre el estado de las interfaces y la asignación de direcciones. Esta práctica es fundamental porque desarrolla en ti una mentalidad de resolución de problemas, indispensable para cualquier profesional de redes.
+    </p>
+  </section>
+
+  <!-- Módulo 3 -->
+  <section class="columna-curso izquierda">
+    <div class="imagen">
+      <img src="laboratorio 3.jpg" alt="enrutamiento y simulacion">
+    </div>
+    <div class="texto">
+    <h2>Módulo 3: Laboratorios de enrutamiento y switching</h2>
+    <p>
+      En este módulo te adentrarás en escenarios más avanzados que constituyen la base del diseño de redes empresariales. La configuración de protocolos de enrutamiento dinámico como <strong>RIP, OSPF y EIGRP</strong> será uno de los principales ejes de estudio. A través de la práctica comprenderás cómo los routers comparten información de enrutamiento, cómo eligen las mejores rutas hacia los destinos y qué métricas utilizan para tomar decisiones. Aprenderás a reconocer las diferencias entre protocolos de vector de distancia como RIP, que se basan en el conteo de saltos, y protocolos de estado de enlace como OSPF, que construyen un mapa completo de la red para calcular las rutas más eficientes. Se abordará también <strong>EIGRP</strong>, que combina características de ambos enfoques y se ha convertido en un estándar en muchas implementaciones de Cisco por su rapidez de convergencia y flexibilidad. Esta experiencia te permitirá dimensionar las ventajas de los protocolos dinámicos frente a la configuración estática, especialmente en redes medianas y grandes donde los cambios son frecuentes y las rutas deben adaptarse de manera automática.
+    </p>
+    <p>
+      Otro tema fundamental será la implementación de <strong>VLANs</strong>, que constituyen una de las herramientas más poderosas para la segmentación lógica de redes. Entenderás que, a través de VLANs, una misma infraestructura física puede dividirse en múltiples dominios de broadcast, mejorando la seguridad y la eficiencia del tráfico. La práctica incluirá la configuración de <strong>troncales</strong>, que permiten que un mismo enlace transporte tráfico de múltiples VLANs utilizando protocolos como IEEE 802.1Q, y el uso de <strong>VTP</strong> como mecanismo de gestión centralizada de VLANs en grandes redes con decenas de switches. Estas configuraciones son esenciales en entornos empresariales donde la correcta segmentación y administración del tráfico determina la calidad de la red.
+    </p>
+    <p>
+      El módulo también profundizará en los problemas de capa 2, en especial los bucles de red. A través del estudio de <strong>STP (Spanning Tree Protocol)</strong> aprenderás cómo se evitan las tormentas de broadcast y la saturación de la red mediante la creación de una topología lógica libre de bucles. Analizarás cómo los switches eligen un puente raíz, cómo se calculan las rutas preferidas y qué papel juegan las prioridades y costos en la toma de decisiones. Del mismo modo, se estudiará la importancia de la redundancia en la capa de enrutamiento con protocolos como <strong>HSRP</strong>, que permiten que varios routers trabajen como un único gateway virtual, garantizando continuidad en el acceso a la red incluso cuando uno de los equipos principales falla. Con estos conocimientos adquirirás una visión práctica de cómo se diseñan redes con alta disponibilidad y estabilidad, elementos que son críticos en las organizaciones modernas.
+    </p>
+    <p>
+      Finalmente, se introducirá el concepto de diseño jerárquico de redes basado en las capas de acceso, distribución y núcleo. Comprenderás que esta metodología no solo facilita la organización de la infraestructura, sino que además permite escalar la red de forma ordenada, mejorar la redundancia y optimizar la administración. Con este módulo estarás en capacidad de configurar, analizar y documentar redes medianas con un nivel de realismo cercano al que se vive en ambientes profesionales.
+    </p>
+  </section>
+
+  <!-- Módulo 4 -->
+  <section>
+    <h2>Módulo 4: Escenarios de servicios de red</h2>
+    <p>
+      Una red no es únicamente un conjunto de dispositivos conectados entre sí, sino un entorno que provee servicios a los usuarios. En este módulo trabajarás con servicios esenciales como <strong>DHCP, DNS, NAT y NTP</strong>, los cuales son la columna vertebral de cualquier infraestructura moderna. El primero de ellos, DHCP, será estudiado como mecanismo para la asignación dinámica de direcciones IP, evitando la tarea repetitiva y propensa a errores de configurar cada host manualmente. Comprenderás cómo funciona el proceso de descubrimiento y concesión de direcciones y cómo administrar rangos de direcciones disponibles para diferentes segmentos de la red. En paralelo, se configurará DNS como servicio crítico de resolución de nombres, que permite traducir direcciones IP en identificadores fáciles de recordar y que constituye la base de la navegación en Internet y en aplicaciones corporativas.
+    </p>
+    <p>
+      También aprenderás a implementar <strong>NAT</strong>, una técnica que permite que múltiples equipos dentro de una red privada puedan acceder a Internet utilizando una sola dirección IP pública. Este servicio no solo resuelve la escasez de direcciones IPv4, sino que además añade una capa de seguridad al ocultar la estructura interna de la red. Se analizarán las diferencias entre NAT estático, dinámico y la traducción de puertos PAT, aplicando casos prácticos en cada uno de ellos. Del mismo modo, se trabajará con <strong>NTP</strong> como protocolo de sincronización horaria, comprendiendo su impacto en la coherencia de registros de eventos, en auditorías de seguridad y en aplicaciones sensibles al tiempo. Una red sin sincronización puede presentar fallos en autenticaciones, inconsistencias en bases de datos y problemas en el análisis de logs, por lo que este tema resulta esencial.
+    </p>
+    <p>
+      A lo largo del módulo se recrearán escenarios de laboratorio en los que se implementarán servidores DHCP, DNS y NTP dentro de los simuladores, y se probará su correcto funcionamiento a través de clientes configurados en la red. Estos ejercicios te ayudarán a comprender cómo estos servicios se interrelacionan y garantizan el funcionamiento cotidiano de una empresa. Al finalizar tendrás una visión clara del rol estratégico que juegan los servicios de red y de cómo integrarlos en diseños robustos y confiables.
+    </p>
+  </section>
+
+  <!-- Módulo 5 -->
+  <section class="columna-curso izquierda">
+    <div class="imagen">
+      <img src="laboratorio 5.jpg" alt="resolucion de incidentes">
+    </div>
+    <div class="texto">
+    <h2>Módulo 5: Seguridad y resolución de incidentes</h2>
+    <p>
+      La seguridad en redes es un campo crítico que no puede ser ignorado en ninguna organización. En este módulo estudiarás las principales técnicas de protección de la infraestructura, comenzando con la configuración de <strong>listas de control de acceso (ACL)</strong>, que permiten filtrar el tráfico de acuerdo con criterios específicos como direcciones IP de origen y destino, protocolos o puertos. Con estas configuraciones podrás restringir accesos no autorizados, limitar servicios a segmentos concretos y establecer políticas de tráfico claras. Se explorarán las diferencias entre ACL estándar y extendidas y se analizarán ejemplos prácticos de aplicación en entornos de laboratorio.
+    </p>
+    <p>
+      También trabajarás con medidas de protección de puertos en switches, configurando parámetros que bloquean intentos de conexión indebida o la inserción de dispositivos no autorizados. Comprenderás que estas configuraciones son esenciales en entornos donde múltiples usuarios conectan sus dispositivos, ya que evitan ataques de tipo spoofing o saturación de tablas de direcciones. Además, se introducirán conceptos básicos de firewalls en entornos simulados, mostrando cómo controlar el tráfico entre diferentes segmentos de red y reforzar el perímetro de seguridad.
+    </p>
+    <p>
+      Los laboratorios de este módulo incluirán la simulación de incidentes reales, como ataques de denegación de servicio, conflictos de direcciones IP, accesos no autorizados y caídas de servicio. De esta manera, no solo aprenderás a configurar medidas preventivas, sino también a diagnosticar problemas bajo presión y a documentar cada hallazgo de forma estructurada. Desarrollarás pensamiento crítico y capacidad de análisis para aplicar metodologías de resolución de problemas, entendiendo que la seguridad es un proceso dinámico y en constante evolución.
+    </p>
+  </section>
+
+  <!-- Módulo 6 -->
+  <section>
+    <h2>Módulo 6: Proyecto integrador de simulación</h2>
+    <p>
+      El cierre del curso se centra en la aplicación práctica de todos los conocimientos adquiridos en un <strong>proyecto integrador</strong>. Este reto consiste en diseñar una red empresarial completa que contemple múltiples sedes interconectadas, protocolos de enrutamiento dinámico para la comunicación entre sucursales, servicios de red esenciales como DHCP, DNS y NAT, así como mecanismos de seguridad y redundancia que garanticen disponibilidad y continuidad en caso de fallos. El proyecto no será una simple práctica, sino un escenario que busca replicar las condiciones reales en las que un administrador de redes debe desenvolverse.
+    </p>
+    <p>
+      El proceso requerirá que realices una planificación detallada, diseñes topologías de red con criterios jerárquicos, configures routers y switches con protocolos de enrutamiento, implementes servicios de red internos, establezcas políticas de seguridad con ACL y redundancia en gateways y finalmente realices pruebas de conectividad y desempeño. Cada paso deberá ser documentado en informes técnicos que describan el diseño, la implementación, los problemas encontrados y las soluciones aplicadas. Con este ejercicio no solo demostrarás conocimientos técnicos, sino también tu capacidad de análisis, resolución de problemas y comunicación profesional.
+    </p>
+  </section>
+
+  <!-- Práctica y evaluación -->
+  <section>
+    <h2>Práctica y evaluación</h2>
+    <p>
+      Cada módulo del curso incluye prácticas obligatorias que deberás realizar utilizando simuladores como Packet Tracer, GNS3 o EVE-NG. Se espera que no solo ejecutes los comandos de configuración, sino que además documentes tu trabajo de forma ordenada. Para ello deberás realizar capturas de pantalla de los resultados, guardar los archivos de simulación y redactar informes técnicos donde se describan los objetivos de cada laboratorio, los procedimientos seguidos y las conclusiones alcanzadas. Estos informes servirán como evidencia de tu progreso y como material de consulta en proyectos futuros.
+    </p>
+    <p>
+      La evaluación se centrará en tres aspectos principales: la calidad de las configuraciones, la capacidad para resolver los problemas planteados y la claridad en la documentación entregada. No se trata únicamente de que el laboratorio funcione, sino de que se demuestre comprensión del proceso, análisis de los errores y capacidad de reflexión. El proyecto integrador final tendrá un peso mayor en la calificación, ya que resume todos los aprendizajes del curso y refleja el nivel de preparación para afrontar escenarios profesionales.
+    </p>
+  </section>
+
+  <!-- Extras -->
+  <section>
+    <h2>Extras</h2>
+    <p>
+      Como complemento al contenido principal se ofrecerán recursos adicionales pensados para reforzar tu aprendizaje autónomo y acercarte aún más a la realidad del trabajo en redes. Entre estos materiales se incluyen plantillas de documentación de redes que podrás adaptar en tus propios proyectos, ejemplos de informes técnicos elaborados con estándares profesionales, enlaces a repositorios con topologías prediseñadas listas para practicar en los simuladores y guías de instalación y configuración de herramientas como Packet Tracer, GNS3 y EVE-NG. Estos recursos han sido seleccionados para que tengas un apoyo continuo incluso fuera de las clases y para que te familiarices con las buenas prácticas que los profesionales utilizan en el campo laboral.
+    </p>
+    <p>
+      La idea de los recursos extras es que puedas ir un paso más allá del curso, explorando configuraciones más avanzadas, comparando diferentes enfoques y construyendo un portafolio personal de prácticas y documentación que podrás mostrar en el futuro como evidencia de tu formación y de tu capacidad técnica en el área de redes.
+    </p>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- WIDGET DE CHAT FLOTANTE -->
+  <!-- ============================================ -->
+  <div id="chat-bubble">
+    <svg viewBox="0 0 24 24">
+      <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/>
+    </svg>
+    <div id="notification-badge">0</div>
+  </div>
+
+  <div id="chat-container">
+    <div id="chat-header">
+      <div>
+        <h3>Chat del Curso</h3>
+        <p id="online-count">Conectando...</p>
+      </div>
+      <button id="close-chat">×</button>
+    </div>
+
+    <div id="login-screen">
+      <h4>⚠️ Acceso Requerido</h4>
+      <p>Debes iniciar sesión en la plataforma para usar el chat</p>
+      <button id="redirect-login" onclick="window.location.href='index.html'">Ir a Iniciar Sesión</button>
+    </div>
+
+    <div id="messages-area"></div>
+    <div id="typing-indicator"></div>
+
+    <div id="message-input-area">
+      <input type="text" id="message-input" placeholder="Escribe un mensaje...">
+      <button id="send-btn">
+        <svg viewBox="0 0 24 24">
+          <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Firebase SDK v8 (MISMA VERSIÓN PARA TODO) -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+
+  <script>
+    console.log('🚀 Iniciando script del chat...');
+
+    // ============================================
+    // CONFIGURACIÓN DE FIREBASE AUTH
+    // ============================================
+    const authConfig = {
+      apiKey: "AIzaSyB0YnEVKCfwL_01rIg77Z-VscbJ2pGkVVY",
+      authDomain: "jyb-netlearn-4915c.firebaseapp.com",
+      projectId: "jyb-netlearn-4915c",
+      storageBucket: "jyb-netlearn-4915c.appspot.com",
+      messagingSenderId: "178015000219",
+      appId: "1:178015000219:web:854cfcee1ea5fe2466983e"
+    };
+
+    // Inicializar Firebase Auth
+    firebase.initializeApp(authConfig);
+    const auth = firebase.auth();
+    console.log('✅ Firebase Auth inicializado');
+
+    // ============================================
+    // CONFIGURACIÓN DE FIREBASE DATABASE (CHAT)
+    // ============================================
+    const chatConfig = {
+      apiKey: "AIzaSyAiVBSQzWPUB4MU6__zHNwgc1Xn3laiR0w",
+      authDomain: "chat-e7a0d.firebaseapp.com",
+      databaseURL: "https://chat-e7a0d-default-rtdb.firebaseio.com",
+      projectId: "chat-e7a0d",
+      storageBucket: "chat-e7a0d.firebasestorage.app",
+      messagingSenderId: "355057750955",
+      appId: "1:355057750955:web:994cf6f512f35a4021b8ee"
+    };
+
+    // Inicializar segunda instancia para Database
+    const chatApp = firebase.initializeApp(chatConfig, "chatApp");
+    const database = chatApp.database();
+    console.log('✅ Firebase Database inicializado');
+
+    // CONFIGURACIÓN DEL CHAT
+    const ROOM_ID = 'curso-2';
+
+    // Estado del chat
+    let username = '';
+    let isLoggedIn = false;
+    let lastMessageCount = 0;
+    let isTyping = false;
+    let typingTimeout;
+
+    // Elementos del DOM
+    const chatBubble = document.getElementById('chat-bubble');
+    const chatContainer = document.getElementById('chat-container');
+    const closeChat = document.getElementById('close-chat');
+    const loginScreen = document.getElementById('login-screen');
+    const messagesArea = document.getElementById('messages-area');
+    const messageInputArea = document.getElementById('message-input-area');
+    const messageInput = document.getElementById('message-input');
+    const sendBtn = document.getElementById('send-btn');
+    const onlineCount = document.getElementById('online-count');
+    const notificationBadge = document.getElementById('notification-badge');
+    const typingIndicator = document.getElementById('typing-indicator');
+
+    // Referencias de Firebase Database
+    const messagesRef = database.ref(`chats/${ROOM_ID}/messages`);
+    const usersRef = database.ref(`chats/${ROOM_ID}/users`);
+    const typingRef = database.ref(`chats/${ROOM_ID}/typing`);
+
+    // ============================================
+    // DETECTAR USUARIO AUTENTICADO
+    // ============================================
+    console.log('🔍 Verificando autenticación...');
+    
+    auth.onAuthStateChanged(function(user) {
+        console.log('👤 Usuario:', user);
+        
+        if (user) {
+            // ✅ Usuario autenticado - usar su nombre
+            username = user.displayName || user.email.split('@')[0];
+            console.log('✅ Nombre del usuario:', username);
+            autoLogin();
+        } else {
+            // ❌ No autenticado
+            console.log('❌ Usuario NO autenticado');
+            isLoggedIn = false;
+            loginScreen.style.display = 'flex';
+            messagesArea.classList.remove('show');
+            messageInputArea.classList.remove('show');
+        }
+    });
+
+    // Login automático
+    function autoLogin() {
+        console.log('🚀 Auto-login para:', username);
+        isLoggedIn = true;
+
+        // Agregar usuario online
+        const userRef = usersRef.child(username);
+        userRef.set({
+            name: username,
+            joinedAt: firebase.database.ServerValue.TIMESTAMP
+        }).then(() => {
+            console.log('✅ Usuario agregado a lista online');
+        }).catch(err => {
+            console.error('❌ Error al agregar usuario:', err);
+        });
+
+        // Eliminar al desconectar
+        userRef.onDisconnect().remove();
+
+        // Mostrar chat
+        loginScreen.style.display = 'none';
+        messagesArea.classList.add('show');
+        messageInputArea.classList.add('show');
+
+        // Mensaje del sistema
+        messagesRef.push({
+            type: 'system',
+            text: `${username} se ha unido al chat`,
+            timestamp: firebase.database.ServerValue.TIMESTAMP
+        });
+
+        console.log('✅ Chat iniciado');
+
+        // Cargar funcionalidades
+        loadMessages();
+        listenToUsers();
+        listenToTyping();
+    }
+
+    // Toggle chat
+    chatBubble.addEventListener('click', () => {
+        console.log('💬 Abriendo/cerrando chat');
+        chatContainer.classList.toggle('open');
+        if (chatContainer.classList.contains('open')) {
+            notificationBadge.classList.remove('show');
+            notificationBadge.textContent = '0';
+            lastMessageCount = 0;
+        }
+    });
+
+    closeChat.addEventListener('click', () => {
+        chatContainer.classList.remove('open');
+    });
+
+    // Cargar mensajes
+    function loadMessages() {
+        console.log('📩 Cargando mensajes...');
+        messagesRef.orderByChild('timestamp').limitToLast(50).on('child_added', (snapshot) => {
+            const msg = snapshot.val();
+            addMessageToDOM(msg);
+            
+            // Notificación
+            if (!chatContainer.classList.contains('open') && msg.username !== username && msg.type !== 'system') {
+                lastMessageCount++;
+                notificationBadge.textContent = lastMessageCount;
+                notificationBadge.classList.add('show');
+            }
+        });
+    }
+
+    // Escuchar usuarios online
+    function listenToUsers() {
+        usersRef.on('value', (snapshot) => {
+            const users = snapshot.val();
+            const count = users ? Object.keys(users).length : 0;
+            onlineCount.textContent = `${count} en línea`;
+        });
+    }
+
+    // Escuchar indicador de escritura
+    function listenToTyping() {
+        typingRef.on('value', (snapshot) => {
+            const typing = snapshot.val();
+            if (typing) {
+                const typingUsers = Object.entries(typing)
+                    .filter(([user, isTyping]) => user !== username && isTyping)
+                    .map(([user]) => user);
+                
+                if (typingUsers.length > 0) {
+                    typingIndicator.textContent = `${typingUsers[0]} está escribiendo...`;
+                    typingIndicator.style.display = 'block';
+                } else {
+                    typingIndicator.style.display = 'none';
+                }
+            }
+        });
+    }
+
+    // Enviar mensaje
+    sendBtn.addEventListener('click', sendMessage);
+    messageInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') sendMessage();
+    });
+
+    // Indicador de escritura
+    messageInput.addEventListener('input', () => {
+        if (!isTyping && isLoggedIn) {
+            isTyping = true;
+            typingRef.child(username).set(true);
+        }
+
+        clearTimeout(typingTimeout);
+        typingTimeout = setTimeout(() => {
+            isTyping = false;
+            if (isLoggedIn) {
+                typingRef.child(username).set(false);
+            }
+        }, 1000);
+    });
+
+    function sendMessage() {
+        const text = messageInput.value.trim();
+        if (text && isLoggedIn) {
+            messagesRef.push({
+                type: 'user',
+                username: username,
+                text: text,
+                timestamp: firebase.database.ServerValue.TIMESTAMP
+            });
+            messageInput.value = '';
+            
+            // Limpiar indicador
+            isTyping = false;
+            typingRef.child(username).set(false);
+        }
+    }
+
+    // Agregar mensaje al DOM
+    function addMessageToDOM(msg) {
+        const messageDiv = document.createElement('div');
+        messageDiv.className = 'message';
+
+        if (msg.type === 'system') {
+            messageDiv.classList.add('system');
+            messageDiv.innerHTML = `<span>${msg.text}</span>`;
+        } else {
+            messageDiv.classList.add('user');
+            if (msg.username === username) {
+                messageDiv.classList.add('own');
+            }
+
+            const time = msg.timestamp ? formatTime(new Date(msg.timestamp)) : 'Ahora';
+            messageDiv.innerHTML = `
+                ${msg.username !== username ? `<div class="message-username">${msg.username}</div>` : ''}
+                <div class="message-bubble">
+                    <div>${msg.text}</div>
+                    <div class="message-time">${time}</div>
+                </div>
+            `;
+        }
+
+        messagesArea.appendChild(messageDiv);
+        messagesArea.scrollTop = messagesArea.scrollHeight;
+    }
+
+    function formatTime(date) {
+        return date.toLocaleTimeString('es-ES', { 
+            hour: '2-digit', 
+            minute: '2-digit' 
+        });
+    }
+
+    // Limpiar al cerrar
+    window.addEventListener('beforeunload', () => {
+        if (isLoggedIn) {
+            usersRef.child(username).remove();
+            typingRef.child(username).remove();
+        }
+    });
+
+    console.log('✅ Script del chat completado');
+  </script>
+
+</body>
+</html>

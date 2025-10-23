@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Curso - Configuración y Protocolo de Red | JYB Netlearn</title>
+  <link rel="stylesheet" href="static/styles.css">
+  
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <nav>
+    <ul class="navbar">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="cursos.html">Cursos</a></li>
+      <li><a href="acerca-de-nosotros.html">Acerca de Nosotros</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Encabezado -->
+  <header>
+    <h1>💻 Curso 2: Configuración y Protocolo de Red</h1>
+    <h2>Plataforma Educativa JYB Netlearn</h2>
+  </header>
+
+  <!-- Bienvenida -->
+  <section>
+    <h2>Bienvenida</h2>
+    <p>
+      Bienvenido al curso de <strong>Configuración y Protocolo de Red</strong>. Este programa está pensado 
+      para que aprendas a implementar, configurar y administrar redes de manera práctica. Aquí descubrirás 
+      cómo asignar direcciones IP, configurar routers y switches, habilitar protocolos esenciales y 
+      asegurar que la comunicación entre dispositivos sea fluida y eficiente.
+    </p>
+    <p>
+      Durante este curso no solo verás la teoría, sino que realizarás actividades con ejemplos reales, 
+      simulaciones en Packet Tracer y ejercicios de configuración paso a paso que te prepararán para 
+      enfrentar situaciones de la vida real en el campo de las redes.
+    </p>
+  </section>
+
+  <!-- Video -->
+  <div class="contenido-video">
+    <video controls>
+      <source src="Configuracion.mp4.mp4" type="video/mp4">
+      Tu navegador no soporta la reproducción de video.
+    </video>
+  </div>
+
+  <!-- Módulo 1 -->
+  <section>
+    <h2>Módulo 1: Introducción a la configuración de redes</h2>
+      <p> configuracion de una red implica establecer parámetros en los dispositivos que los dispositivos se comuniquen de manera eficiente. Aunque puede parecer sencillo activar el WI-FI o conectar un cable no lo es detras de cada comuncicacion hay unas reglas especificas para que los dispostivos 
+      intercambien información. Puede ser una impresora, un telefono o una computadora estos requieren ser identificados a traves de una Direccion IP, tener una subred asignada y tener difinidos los caminos a otros dispositivos que se encuentren dentro y fuera de la red. Sin esta configuracion 
+      los dispositivos quedarian aislados y no tendran la posibilidad de enviar y recibir datos correctamente. 
+    </p>
+    <p>
+      En este modulo como los parametros fundamentales como: una direccion IP mal asignada, una mascara de subred incorrecta o una puerta de enlace inexistente puede significar la diferencia 
+      entre una red funcional y una no funcional. Con ejemplos concretos conoceras que sucede cuando en una oficina hay dos computadoras con la misma direccion IP, generando un conflicto que bloquea el acceso a recursos compartidos, o tener mal configurada una puerta de enlace puede hacer que una 
+      empresa no tenga acceso a internet. Tambien analizaras las diferencias entre una red doméstica y una red empresarial, en la cual en la red doméstica solo se necesita conectar un router basico y asignar direcciones, en cambio, en una red empresarial se debe tener en cuenta factores mas 
+      importantes como la seguridad, la segmentacion de trafico y redundancia. Abordaras las implicaciones de malas practicas a la hora de configurar y como un minimo error puede ocasionar la interrupcion de servicios como el correo electronico o los sistemas de gestion. Este modulo te dara una 
+      vision inicial para que logres entender porque la configuracion es la base sobre los procesos de comunicacion en redes.
+    </p>
+  </section>
+
+  <!-- Módulo 2 -->
+    <section class="columna-curso izquierda">
+    <div class="imagen">
+      <img src="Configuracion1.jpg" alt="direcciones ip">
+    </div>
+    <div class="texto">
+    <h2>Módulo 2: Asignación de direcciones IP</h2>
+    <p>
+      El direccionamiento IP es la base de comunicación en redes. Cada dispositivo necesita una identificacion unica para ser reconocido dentro de la red, de la misma manera en que una persona necesita un documento de identidad para ser reconocido en la sociedad. En este modulo aprenderas 
+      como funcionan las direcciones IP, teniendo en cuenta la diferencia entre la asignacion estática y dinámica. La asignacion estática es aquella en la que se le asigna una direccion IP de manera manual a cada dispositivo, esto garantiza un control y evita que haya cambios, pero requiere 
+      mas esfuerzo cuando hay decenas de dispositivos. La asignacion dinámica se realiza a traves de DHCP automatizando el proceso de asignaciones y mas practica para entornos grandes, aunque esta disminuye el control sobre cada direccion. También analizaras las dos versiones que mas se 
+      utilizan en la actualidad que son: IPv4 e IPv6, la IPv4 es la mas común y la podemos encontrar en la mayoría de redes, en cambio, la IPv6 es una respuesta a la escases de direcciones disponibles que se presentan en IPv4, esta no solo presenta mas capacidad, sino que presenta mas 
+      ventajas en seguridad y eficiencia.
+    </p>
+    <p>
+      Aprenderas a calcular subredes, esta habilidad es clave para dividir una red grande en segmentos pequeños en el cual tendran un orden, lo cual permitira aumentar la seguridad y aumentar la organización del trafico. Ademas, trabajaras con ejemplos prácticos de asignacion de direcciones 
+      en sistemas Windows y Linux, configurando routers y switches de manera directa a traves de comandos. Finalmente, se estudiará cómo la asignación correcta de direcciones IP impacta en la escalabilidad de la red y en su capacidad de crecimiento ordenado.
+    </p>
+  </section>
+
+  <!-- Módulo 3 -->
+  <section class="columna-curso izquierda">
+
+  <div class="texto">
+    <h2>Módulo 3: Protocolos de configuración y comunicación</h2>
+    <p>
+      Los protocolos de red son un conjunto de reglas que permita que los dispositivos se puedan comunicar y entender entre sí. Aunque tengas dos dispositivos conectados entre si mediante un 
+      cable, si esta no tiene protocolos de comunicacion no es posible que puedan intercambiar información. Este módulo aborda protocolos esenciales que hacen posible la configuracion 
+      y el funcionamiento de las redes.
+    </p>
+    <p>
+     Aprenderas como el DHCP asigna direcciones IP de manera automatica a los dispositivos que pertenecen a una red, esto lo hace con el fin de evitar que el administrador tenga que 
+     asignar las direcciones de forma manual, y como el DNS traduce los nombres de dominio en direcciones IP que las maquinas entienden. Tambien conoceras el protocolo ARP, que es 
+     el encargado de relacionar direcciones IP con direcciones fisicas de los dispositivos, el protocolo ICMP es indispensable para comprobar la conectividad a traves de comandos 
+     como "ping". Este modulo nos permite entender que sin los protocolos de red no tienen sentido, estos son los que garantizan que las reglas de la comunicacion se cumplan y que 
+     todos los dispositivos puedan trabajar en conjunto.
+    </p>
+  </div>
+     <div class="imagen">
+      <img src="Configuracion2.png" alt="comunicacion">
+    </div>
+
+  </section>
+
+  <!-- Módulo 4 -->
+  <section>
+    <h2>Módulo 4: Configuración de routers y switches</h2>
+    <p>
+     Los routers y switches son los pilares de la red moderna, sin estos no podemos organizar ni dirigir el trafico de datos. Un switch es el encargado de gestionar la comunicacion 
+     dentro de una misma red local, asegurando que los mensajes lleguen al dispositivo que van dirigidos, mientras que un router conecta diferentes redes permitiendole salida al 
+     internet. En este modulo aprenderas a como se configuran estos dispositivos desde lo mas basico a lo mas complejo, en el caso del router comenzaras con la configuracion 
+     de interfaces de red, estableceras rutas estaticas para definir el camino de los paquetes y luego el enrutamiento dinamico con protocolos como RIP y OSPF, que permiten 
+     que los routers aprendan y compartan información de manera automática.
+    </p>
+    <p>
+     Tambien aprenderas la configuracion de seguridad en los routers, utilizando metodos remotos, asi como la implementacion de NAT, esta tecnica que traduce las direcciones 
+     privadas en direcciones publicas y hace que los dispositivos compartan el mismo acceso a internet. En cuanto a los switch aprenderas a crear y administrar VLANs, una 
+     herramienta para segmentar la red en diferentes grupos logicos que mejoran la seguridad y eficiencia. Configuraras enlaces troncales que permiten que las varias VLANs 
+     se comuniquen a través de un único enlace físico y se aplicarán medidas de seguridad en los puertos para evitar accesos no autorizados.
+    </p>
+  </section>
+
+  <!-- Módulo 5 -->
+  <section>
+    <h2>Módulo 5: Resolución de problemas de red</h2>
+    <p>
+     Ninguna red está exenta de fallos, y por ello una de las competencias más valiosas que debe tener un administrador es la capacidad de diagnosticar y solucionar problemas con rapidez y precisión. En este módulo aprenderás a aplicar un método sistemático de troubleshooting que te 
+     permitirá identificar la causa de un problema y resolverlo de manera eficaz. El proceso comienza siempre por la capa física, comprobando cables, conectores y puertos, ya que muchos problemas se deben a defectos de hardware. Luego se verifica la configuración lógica, asegurando 
+     que las direcciones IP, las puertas de enlace y los servidores DNS estén correctamente definidos.
+    </p>
+    <p>
+      Posteriormente se realizan pruebas de conectividad utilizando herramientas como ping para verificar si existe comunicación entre equipos, traceroute para determinar en qué punto 
+      del recorrido de los paquetes se pierde la conexión, ipconfig o ifconfig para revisar la configuración interna de los dispositivos, y netstat para observar conexiones activas y puertos en uso. Se introducirá también la herramienta Wireshark, que permite analizar el tráfico 
+      en profundidad y detectar errores en los protocolos. Se estudiarán escenarios comunes como un usuario que no puede acceder a Internet porque el DNS está mal configurado, dos departamentos que no logran comunicarse porque sus VLANs no están correctamente enlazadas, o servidores 
+      que presentan problemas intermitentes debido a direcciones IP duplicadas. A lo largo del módulo realizarás prácticas que simulan estos fallos y aprenderás a documentar el proceso de diagnóstico y las soluciones aplicadas, lo que te permitirá desarrollar un criterio sólido para enfrentar cualquier problema en el futuro.
+
+    </p>
+  </section>
+
+  <!-- Extras -->
+  <section>
+    <h2>Extras del Curso</h2>
+    <p>
+      Este curso ofrece laboratorios interactivos con Packet Tracer y GNS3 donde podrás practicar cada concepto en un entorno seguro, guías detalladas 
+      que explican paso a paso cada configuración, ejercicios de diagnóstico y resolución de fallas que te pondrán en situaciones similares a las de 
+      la vida real, materiales de repaso como mapas conceptuales y resúmenes para consolidar el aprendizaje, y un certificado digital que validará 
+      tus conocimientos y habilidades en configuración y protocolos de red.
+    </p>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- WIDGET DE CHAT FLOTANTE -->
+  <!-- ============================================ -->
+  <div id="chat-bubble">
+    <svg viewBox="0 0 24 24">
+      <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/>
+    </svg>
+    <div id="notification-badge">0</div>
+  </div>
+
+  <div id="chat-container">
+    <div id="chat-header">
+      <div>
+        <h3>Chat del Curso</h3>
+        <p id="online-count">Conectando...</p>
+      </div>
+      <button id="close-chat">×</button>
+    </div>
+
+    <div id="login-screen">
+      <h4>⚠️ Acceso Requerido</h4>
+      <p>Debes iniciar sesión en la plataforma para usar el chat</p>
+      <button id="redirect-login" onclick="window.location.href='index.html'">Ir a Iniciar Sesión</button>
+    </div>
+
+    <div id="messages-area"></div>
+    <div id="typing-indicator"></div>
+
+    <div id="message-input-area">
+      <input type="text" id="message-input" placeholder="Escribe un mensaje...">
+      <button id="send-btn">
+        <svg viewBox="0 0 24 24">
+          <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Firebase SDK v8 (MISMA VERSIÓN PARA TODO) -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+
+  <script>
+    console.log('🚀 Iniciando script del chat...');
+
+    // ============================================
+    // CONFIGURACIÓN DE FIREBASE AUTH
+    // ============================================
+    const authConfig = {
+      apiKey: "AIzaSyB0YnEVKCfwL_01rIg77Z-VscbJ2pGkVVY",
+      authDomain: "jyb-netlearn-4915c.firebaseapp.com",
+      projectId: "jyb-netlearn-4915c",
+      storageBucket: "jyb-netlearn-4915c.appspot.com",
+      messagingSenderId: "178015000219",
+      appId: "1:178015000219:web:854cfcee1ea5fe2466983e"
+    };
+
+    // Inicializar Firebase Auth
+    firebase.initializeApp(authConfig);
+    const auth = firebase.auth();
+    console.log('✅ Firebase Auth inicializado');
+
+    // ============================================
+    // CONFIGURACIÓN DE FIREBASE DATABASE (CHAT)
+    // ============================================
+    const chatConfig = {
+      apiKey: "AIzaSyAiVBSQzWPUB4MU6__zHNwgc1Xn3laiR0w",
+      authDomain: "chat-e7a0d.firebaseapp.com",
+      databaseURL: "https://chat-e7a0d-default-rtdb.firebaseio.com",
+      projectId: "chat-e7a0d",
+      storageBucket: "chat-e7a0d.firebasestorage.app",
+      messagingSenderId: "355057750955",
+      appId: "1:355057750955:web:994cf6f512f35a4021b8ee"
+    };
+
+    // Inicializar segunda instancia para Database
+    const chatApp = firebase.initializeApp(chatConfig, "chatApp");
+    const database = chatApp.database();
+    console.log('✅ Firebase Database inicializado');
+
+    // CONFIGURACIÓN DEL CHAT
+    const ROOM_ID = 'curso-2';
+
+    // Estado del chat
+    let username = '';
+    let isLoggedIn = false;
+    let lastMessageCount = 0;
+    let isTyping = false;
+    let typingTimeout;
+
+    // Elementos del DOM
+    const chatBubble = document.getElementById('chat-bubble');
+    const chatContainer = document.getElementById('chat-container');
+    const closeChat = document.getElementById('close-chat');
+    const loginScreen = document.getElementById('login-screen');
+    const messagesArea = document.getElementById('messages-area');
+    const messageInputArea = document.getElementById('message-input-area');
+    const messageInput = document.getElementById('message-input');
+    const sendBtn = document.getElementById('send-btn');
+    const onlineCount = document.getElementById('online-count');
+    const notificationBadge = document.getElementById('notification-badge');
+    const typingIndicator = document.getElementById('typing-indicator');
+
+    // Referencias de Firebase Database
+    const messagesRef = database.ref(`chats/${ROOM_ID}/messages`);
+    const usersRef = database.ref(`chats/${ROOM_ID}/users`);
+    const typingRef = database.ref(`chats/${ROOM_ID}/typing`);
+
+    // ============================================
+    // DETECTAR USUARIO AUTENTICADO
+    // ============================================
+    console.log('🔍 Verificando autenticación...');
+    
+    auth.onAuthStateChanged(function(user) {
+        console.log('👤 Usuario:', user);
+        
+        if (user) {
+            // ✅ Usuario autenticado - usar su nombre
+            username = user.displayName || user.email.split('@')[0];
+            console.log('✅ Nombre del usuario:', username);
+            autoLogin();
+        } else {
+            // ❌ No autenticado
+            console.log('❌ Usuario NO autenticado');
+            isLoggedIn = false;
+            loginScreen.style.display = 'flex';
+            messagesArea.classList.remove('show');
+            messageInputArea.classList.remove('show');
+        }
+    });
+
+    // Login automático
+    function autoLogin() {
+        console.log('🚀 Auto-login para:', username);
+        isLoggedIn = true;
+
+        // Agregar usuario online
+        const userRef = usersRef.child(username);
+        userRef.set({
+            name: username,
+            joinedAt: firebase.database.ServerValue.TIMESTAMP
+        }).then(() => {
+            console.log('✅ Usuario agregado a lista online');
+        }).catch(err => {
+            console.error('❌ Error al agregar usuario:', err);
+        });
+
+        // Eliminar al desconectar
+        userRef.onDisconnect().remove();
+
+        // Mostrar chat
+        loginScreen.style.display = 'none';
+        messagesArea.classList.add('show');
+        messageInputArea.classList.add('show');
+
+        // Mensaje del sistema
+        messagesRef.push({
+            type: 'system',
+            text: `${username} se ha unido al chat`,
+            timestamp: firebase.database.ServerValue.TIMESTAMP
+        });
+
+        console.log('✅ Chat iniciado');
+
+        // Cargar funcionalidades
+        loadMessages();
+        listenToUsers();
+        listenToTyping();
+    }
+
+    // Toggle chat
+    chatBubble.addEventListener('click', () => {
+        console.log('💬 Abriendo/cerrando chat');
+        chatContainer.classList.toggle('open');
+        if (chatContainer.classList.contains('open')) {
+            notificationBadge.classList.remove('show');
+            notificationBadge.textContent = '0';
+            lastMessageCount = 0;
+        }
+    });
+
+    closeChat.addEventListener('click', () => {
+        chatContainer.classList.remove('open');
+    });
+
+    // Cargar mensajes
+    function loadMessages() {
+        console.log('📩 Cargando mensajes...');
+        messagesRef.orderByChild('timestamp').limitToLast(50).on('child_added', (snapshot) => {
+            const msg = snapshot.val();
+            addMessageToDOM(msg);
+            
+            // Notificación
+            if (!chatContainer.classList.contains('open') && msg.username !== username && msg.type !== 'system') {
+                lastMessageCount++;
+                notificationBadge.textContent = lastMessageCount;
+                notificationBadge.classList.add('show');
+            }
+        });
+    }
+
+    // Escuchar usuarios online
+    function listenToUsers() {
+        usersRef.on('value', (snapshot) => {
+            const users = snapshot.val();
+            const count = users ? Object.keys(users).length : 0;
+            onlineCount.textContent = `${count} en línea`;
+        });
+    }
+
+    // Escuchar indicador de escritura
+    function listenToTyping() {
+        typingRef.on('value', (snapshot) => {
+            const typing = snapshot.val();
+            if (typing) {
+                const typingUsers = Object.entries(typing)
+                    .filter(([user, isTyping]) => user !== username && isTyping)
+                    .map(([user]) => user);
+                
+                if (typingUsers.length > 0) {
+                    typingIndicator.textContent = `${typingUsers[0]} está escribiendo...`;
+                    typingIndicator.style.display = 'block';
+                } else {
+                    typingIndicator.style.display = 'none';
+                }
+            }
+        });
+    }
+
+    // Enviar mensaje
+    sendBtn.addEventListener('click', sendMessage);
+    messageInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') sendMessage();
+    });
+
+    // Indicador de escritura
+    messageInput.addEventListener('input', () => {
+        if (!isTyping && isLoggedIn) {
+            isTyping = true;
+            typingRef.child(username).set(true);
+        }
+
+        clearTimeout(typingTimeout);
+        typingTimeout = setTimeout(() => {
+            isTyping = false;
+            if (isLoggedIn) {
+                typingRef.child(username).set(false);
+            }
+        }, 1000);
+    });
+
+    function sendMessage() {
+        const text = messageInput.value.trim();
+        if (text && isLoggedIn) {
+            messagesRef.push({
+                type: 'user',
+                username: username,
+                text: text,
+                timestamp: firebase.database.ServerValue.TIMESTAMP
+            });
+            messageInput.value = '';
+            
+            // Limpiar indicador
+            isTyping = false;
+            typingRef.child(username).set(false);
+        }
+    }
+
+    // Agregar mensaje al DOM
+    function addMessageToDOM(msg) {
+        const messageDiv = document.createElement('div');
+        messageDiv.className = 'message';
+
+        if (msg.type === 'system') {
+            messageDiv.classList.add('system');
+            messageDiv.innerHTML = `<span>${msg.text}</span>`;
+        } else {
+            messageDiv.classList.add('user');
+            if (msg.username === username) {
+                messageDiv.classList.add('own');
+            }
+
+            const time = msg.timestamp ? formatTime(new Date(msg.timestamp)) : 'Ahora';
+            messageDiv.innerHTML = `
+                ${msg.username !== username ? `<div class="message-username">${msg.username}</div>` : ''}
+                <div class="message-bubble">
+                    <div>${msg.text}</div>
+                    <div class="message-time">${time}</div>
+                </div>
+            `;
+        }
+
+        messagesArea.appendChild(messageDiv);
+        messagesArea.scrollTop = messagesArea.scrollHeight;
+    }
+
+    function formatTime(date) {
+        return date.toLocaleTimeString('es-ES', { 
+            hour: '2-digit', 
+            minute: '2-digit' 
+        });
+    }
+
+    // Limpiar al cerrar
+    window.addEventListener('beforeunload', () => {
+        if (isLoggedIn) {
+            usersRef.child(username).remove();
+            typingRef.child(username).remove();
+        }
+    });
+
+    console.log('✅ Script del chat completado');
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acerca de Nosotros - JYB Netlearn</title>
+   <link rel="stylesheet" href="static/styles.css">
+</head>
+<body>
+
+  <nav>
+    <ul class="navbar">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="cursos.html">Cursos</a></li>
+      <li><a href="acerca-de-nosotros.html">Acerca de Nosotros</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="#" onclick="mostrarModal('loginModal')">Iniciar Sesión</a></li>
+      <li><a href="#" onclick="mostrarModal('registroModal')">Registrarse</a></li>
+      
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Acerca de JYB Netlearn</h1>
+    <p>Conoce nuestra historia y nuestra misión.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>¿Quienes Somos?</h2>
+      <p>Somos una plataforma wed interactiva especializada en la enseñanza de redes de computadores,diseñada para ofrecer una experiencia educativa moderna, practica y accesible.</p>
+    </section>
+    
+    <section>
+      <h2>Nuestra Historia</h2>
+      <p>JYB Netlearn nació gracias a dos compañeros que necesitaban desarrollar un proyecto productivo para poder finalizar su año lectivo. Combinamos las ideas de nuestros jefes y, de esta manera, surgió "JYB Netlearn".</p>
+    </section>
+
+    <section>
+      <h2>Nuestro Equipo</h2>
+      <p>Somos un grupo de educadores en redes, liderado por tres integrantes principales: Joel Alvarez, Juan Camilo Yandy y Brayan Bolivar.</p>
+    </section>
+
+    </section>
+    <section>
+      <h2>Nuestra Mision<h2>
+      <p>Facilitar el aprendizaje de redes de computadores mediante contenido educativo, práctico y actualizado, desarrollando habilidades en administración de redes de computadores mediante una página web.</p>
+      </section>
+
+    <section>
+      <h2>Nuestra Vision</h2>
+      <p>Nos visionamos en el 2028 como una de las mejores empresas en el campo de enseñanza en redes de computadores en Colombia, a través de una página web interactiva que cuenta con los recursos necesarios para el fácil aprendizaje de estas habilidades.</p>
+    </section>
+ 
+    <section>
+      <h2>Nuestros Valores</h2>
+      <p>RESPETO :Crear relaciones entre los miembros del equipo, Mejorar la comunicación, tener buen compañerismo y reducir el estrés que produce la productividad y la colaboración.<P></P>
+
+         CREATIVIDAD :Es la capacidad que tenemos los trabajadores para innovar o generar nuevas estrategias para nuestro crecimiento continuo.<P></P>
+
+         SERVICIO :Es la vocación que nos motiva a satisfacer las necesidades del cliente.<P></P>
+
+         HONESTIDAD :Es actuar con transparencia y sinceridad ante los problemas que se presenten en la empresa. Aprendizaje  continuo que nos permita conocimiento y habilidades para crear constantes cambios empresariales.</p><P>
+
+    </section>
+    
+    <section>
+      <h2>Qué Ofrecemos</h2>
+      <p>Plataformas interactivas, cursos actualizados y una comunidad diseñada para ayudarte a ampliar tus conocimientos en redes de computadoras.</p>
+    </section>
+
+    <section>
+      <h2>Comprometidos Con La Educacion Digital</h2>
+      <p>En nuestra plataforma,creemos firmemente que la educacion digital es la clave para construir un futuro más accesible,innovador y conectado.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 JYB Netlearn - Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Scripts para modales si quieres que funcionen igual que en index -->
+  <script>
+    function mostrarModal(id) {
+      document.getElementById(id).style.display = 'flex';
+    }
+
+    function cerrarModal(id) {
+      document.getElementById(id).style.display = 'none';
+    }
+
+    window.onclick = function(event) {
+      if (event.target.classList.contains('modal')) {
+        event.target.style.display = 'none';
+      }
+    }
+  </script>
+
+</body>
+</html>
